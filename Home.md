@@ -16,5 +16,5 @@ __[Phamhilator][h2]__ is a .NET-based [internet bot][a1] written in [__`C#`__][a
 [a3]: http://stackexchange.com/questions?tab=realtime
 [a4]: http://stackexchange.com/
 [a5]: http://chat.meta.stackexchange.com/rooms/773/low-quality-posts-hq
-[a6]: http://meta.stackexchange.com/
-[a7]: http://chat.meta.stackexchange.com/
+[a6]: http://chat.meta.stackexchange.com/
+[a7]: http://meta.stackexchange.com/
