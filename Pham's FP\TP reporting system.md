@@ -12,6 +12,10 @@ What does `@BotUsername fp` actually do?
 
 1. Increment the score of each found blacklist term by 1,
 
-2. Increment the score of each *not* found whitelist term to,  
+2. Increment the score of each *not* found<sup>1</sup> whitelist term to,  
  `x = oldWhiteScore / oldBlackScore`  
  `newWhiteScore = x * (blackTermScore + 1)`
+
+<br>
+
+<sup>1: Remember, whitelist terms *are* site specific. Whereas blacklist terms apply network wide.</sup>
