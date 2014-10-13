@@ -10,11 +10,11 @@
 
  - `>>baadd term (lq/spam/off/name) (regex term)` Adds a new regex term to the specified subfilter of the answer blacklist. 
 
- - <code>>>baremove term (lq/spam/off/name) (regex term)` Removes a term from the specified subfilter of the answer blacklist.
+ - `>>baremove term (lq/spam/off/name) (regex term)` Removes a term from the specified subfilter of the answer blacklist.
  
- - <code>>>waadd term (lq/spam/off/name) (site, e.g., stackoverflow.com) (regex term)` Adds a new term to the specified subfilter of the answer whitelist.
+ - `>>waadd term (lq/spam/off/name) (site, e.g., stackoverflow.com) (regex term)` Adds a new term to the specified subfilter of the answer whitelist.
  
- - <code>>>waremove term (lq/spam/off/name) (site, e.g., stackoverflow.com) (regex term)` Removes a term from the specified subfilter of the answer whitelist.
+ - `>>waremove term (lq/spam/off/name) (site, e.g., stackoverflow.com) (regex term)` Removes a term from the specified subfilter of the answer whitelist.
  
 <h2>Tag Commands:</h2>
 
