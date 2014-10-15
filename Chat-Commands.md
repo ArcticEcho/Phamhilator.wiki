@@ -32,6 +32,8 @@
  
 <h2>Misc. Commands:</h2>
 
+ - `>>status` Prints the bot's current status.
+
  - `>>(stats/info)` Prints information about the bot.
  
  - `>>(help/commands)` Prints a link to this page.
@@ -55,6 +57,8 @@
  - `>>kill-it-with-no-regrets-for-sure` Tells the bot to shut down.
 
  - `>>full scan` Enables/disables full scan functionality (answers detection, author rep/post score checks and question body checks). 
+
+ - `>>set status enter-status-message-here` Sets the bot's current status message (which printed by the `>>status` command).
  
 <br>
 
