@@ -38,6 +38,8 @@
  
  - `@BotUsername (sanitise/sanitize/clean)` (Assuming you're replying to a previous report) tells the bot to censor the report's title.
  
+ - `@BotUsername (del/delete/remove)` (Assuming you're replying to a previous report) tells the bot to delete report.
+ 
 <br>
 
 <h2>Owner Commands:</h2>
