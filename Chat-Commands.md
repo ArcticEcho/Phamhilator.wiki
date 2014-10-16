@@ -1,6 +1,6 @@
 ##Term Commands:
 
-The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/qt/qb)-(lq/spam/off/name) (if del, term's site name) regex-term`
+The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/qt/qb)-(lq/spam/off/name) (if w, term's site name) regex-term`
 
 ####Filter Types
 
@@ -26,7 +26,7 @@ The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/
 
   - `name` = username filter. 
 
-When using `del` the term's site must be specified (just before the term; being separated by a space), like so: `>>del-b-qt-spam stackoverflow.com (?i)buy super pills!`
+When adding/removing terms to/from the whitelist (`w`) the term's site must be specified (just before the term; being separated by a space), like so: `>>add-w-qt-spam stackoverflow.com (?i)buy super pills!`
  
 <h2>Tag Commands:</h2>
 
