@@ -1,53 +1,53 @@
-##### Blacklisted Spam Question Terms
+#### Blacklisted Terms
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/Spam%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Spam%20Terms.txt).
+ - ##### Spam
 
-##### Blacklisted Spam Answer Terms
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/Spam%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/Spam%20Terms.txt).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Spam%20Terms.txt).
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Spam%20Terms.txt).
 
-##### Blacklisted LQ Question Terms
+ - ##### LQ
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/LQ%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/LQ%20Terms.txt).
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/LQ%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/LQ%20Terms.txt).
 
-##### Blacklisted LQ Answer Terms
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/LQ%20Terms.txt).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/LQ%20Terms.txt).
+ - ##### Offensive
 
-##### Blacklisted Offensive Question Terms
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/Offensive%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/Offensive%20Terms.txt).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/Offensive%20Terms.txt) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/Black%20Filter%20Terms/Offensive%20Terms.txt).
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Offensive%20Terms.txt).
 
-##### Blacklisted Offensive Answer Terms
+ - ##### Usernames
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Offensive%20Terms.txt).
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/Bad%20Username%20Terms.txt).
 
-##### Blacklisted Question Username Terms
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Answer/Black%20Filter%20Terms/Bad%20Username%20Terms.txt).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Title/Black%20Filter%20Terms/Bad%20Username%20Terms.txt).
+<br>
 
------
+#### Whitelisted Terms
 
-##### Whitelisted Question Spam Terms
+ - ##### Spam
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/Spam) & [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Body/White%20Filter%20Terms/Spam).
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/Spam) & [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Body/White%20Filter%20Terms/Spam).
 
-##### Whitelisted Answer Spam Terms
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/Spam).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/Spam).
+ - ##### LQ
 
-##### Whitelisted LQ Question Terms
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/LQ) &  [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Body/White%20Filter%20Terms/LQ).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/LQ) &  [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Body/White%20Filter%20Terms/LQ).
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/LQ).
 
-##### Whitelisted LQ Answer Terms
+ - ##### Offensive
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/LQ).
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/Spam) & [here](https://github.com/ArcticEcho/Phamhilator/blob/master/Phamhilator/Question/Body/White%20Filter%20Terms/Spam%20Terms.txt).
 
-##### Whitelisted Offensive Question Terms
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/Offensive).
 
-Can be found: 
+ - #### Usernames
 
-##### Whitelisted Offensive Answer Terms
+  - Questions: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Question/Title/White%20Filter%20Terms/Bad%20Username).
 
-Can be found: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/Offensive).
+  - Answers: [here](https://github.com/ArcticEcho/Phamhilator/tree/master/Phamhilator/Answer/White%20Filter%20Terms/Bad%20Username).
