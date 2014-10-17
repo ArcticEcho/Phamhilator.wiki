@@ -52,9 +52,13 @@ The following commands all assume you're replying to a previous report.
  
  - `>>(help/commands)` prints a link to this page.
  
- - `@BotUsername (sanitise/sanitize/clean)` (assuming you're replying to a previous report) tells the bot to censor the report's title.
+The following commands assume you're replying to a previous report.
+
+ - `@BotUsername (sanitise/sanitize/clean)` tells the bot to censor the report's title.
  
- - `@BotUsername (del/delete/remove)` (assuming you're replying to a previous report) tells the bot to delete report.
+ - `@BotUsername (del/delete/remove)` tells the bot to delete report.
+ 
+ - `@BotUsername (why/terms)` prints all the found terms (and their scores) of the report.
  
 <br>
 
