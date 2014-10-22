@@ -90,4 +90,4 @@ The following commands assume you're replying to a previous report.
  
 <br>
 
- <sup>*Note: all regexes **are** case sensitive.*</sup>
+ <sup><i>Note: all regexes <b>are</b> case sensitive.</i></sup>
