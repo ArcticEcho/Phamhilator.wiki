@@ -26,15 +26,23 @@ The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/
 
   - `name` = username filter. 
 
-When adding/removing terms to/from the whitelist (`w`) the term's site must be specified (just before the term; being separated by a space), like so: `>>add-w-qt-spam stackoverflow.com (?i)buy super pills!`
+When adding/removing terms to/from the whitelist (`w`) the term's site must be specified (just before the term; being separated by a space), like so: `>>add-w-qt-spam stackoverflow.com (?i)natural`
+
+####Editing Terms
+
+The `edit` command structure is the same as the`add` & `dell` commands, but, the old and new term are separated by `¬¬¬`, for example,
+
+ - `>>edit-b-qt-spam (?i)some-old-term¬¬¬(?i)some-new-term` this edits a blacklisted term belonging to the spam filter.
+
+ - `>>edit-w-qt-lq stackoverflow.com (?i)another-old-term¬¬¬(?i)another-new-term` this edits a whitelisted term for the site `stackoverflow.com` which belongs to the low quality filter.
  
-<h2>Tag Commands:</h2>
+##Tag Commands:
 
  - `>>add tag (site, e.g., stackoverflow.com) (tag name) (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
  
  - `>>remove tag (site, e.g., stackoverflow.com) (tag name)` removes a tag from the specified site from the BTD.
  
-<h2>FP/TP Commands:</h2>
+##FP/TP Commands:
 
 The following commands all assume you're replying to a previous report.
 
@@ -44,7 +52,7 @@ The following commands all assume you're replying to a previous report.
 
  - `@BotUsername tpa` does the same as `tp` but also posts the report in the secondary (announcement) room.
  
-<h2>Misc. Commands:</h2>
+##Misc. Commands:
 
  - `>>status` prints the bot's current status.
 
@@ -62,15 +70,17 @@ The following commands assume you're replying to a previous report.
  
 <br>
 
-<h2>Owner Commands:</h2>
+##Owner Commands:
 
  - `>>start` starts (resumes) the bot.
  
  - `>>pause` pauses the bot.
  
  - `>>add user (user id, e.g., 0123456)` adds a new user to the command access list.
+ 
+ - `>>ban user (user id, e.g., 0123456)` **permanently** bans a user from accessing *all* the bot's commands.
 
- - `>>threshold (percentage, e.g., 12.75)` sets the lower limit of the report accuracy percentage filter (do <i>not</i> include the percentage sign).
+ - `>>threshold (percentage, e.g., 12.75)` sets the lower limit of the report accuracy percentage filter (do *not* include the percentage sign).
  
  - `>>kill-it-with-no-regrets-for-sure` tells the bot to shut down.
 
@@ -80,4 +90,4 @@ The following commands assume you're replying to a previous report.
  
 <br>
 
- <sup><i>Note: all regexes <b>are</b> case sensitive.</i></sup>
+ <sup>*Note: all regexes **are** case sensitive.*</sup>
