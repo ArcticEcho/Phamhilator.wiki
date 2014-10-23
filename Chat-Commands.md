@@ -78,7 +78,7 @@ The following commands assume you're replying to a previous report.
  
  - `>>add user (user id, e.g., 0123456)` adds a new user to the command access list.
  
- - `>>ban user (user id, e.g., 0123456)` **permanently** bans a user from accessing *all* the bot's commands.
+ - `>>ban user (user id, e.g., 0123456)` **permanently** bans a user from accessing *all* the bot's commands (this command is also **irreversible**).
 
  - `>>threshold (percentage, e.g., 12.75)` sets the lower limit of the report accuracy percentage filter (do *not* include the percentage sign).
  
