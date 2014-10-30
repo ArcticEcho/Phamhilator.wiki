@@ -35,13 +35,27 @@ The `edit` command structure is the same as the`add` & `dell` commands, but, the
  - `>>edit-b-qt-spam (?i)some-old-term¬¬¬(?i)some-new-term` this edits a blacklisted term belonging to the spam filter.
 
  - `>>edit-w-qt-lq stackoverflow.com (?i)another-old-term¬¬¬(?i)another-new-term` this edits a whitelisted term for the site `stackoverflow.com` which belongs to the low quality filter.
+
+####Toggling With `auto`
+
+Marking a term with the `auto` command will cause any report that is caught (with said term) to be automatically posted in the secondary room (which will also cause it to bypass the primary room). The `auto` command's structure is also the same as `add` and `del` term commands, but, this command also has an optional flag for persistence (by appending the `-p` flag).
+
+For example,
+
+ - `>>auto-b-qt-lq (?i)halp me` will **temporarily** (the change will be reverted with the next reboot) *toggle* (invert the boolean value) of the term's auto field (by default this field is set to `false`).
  
+- `>>auto-b-qb-spam-p (?)buy now` will **save** the toggle (changes will *not* be lost after a reboot).
+
+<br>
+
 ##Tag Commands:
 
  - `>>add tag (site, e.g., stackoverflow.com) (tag name) (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
  
  - `>>remove tag (site, e.g., stackoverflow.com) (tag name)` removes a tag from the specified site from the BTD.
  
+<br>
+
 ##FP/TP Commands:
 
 The following commands all assume you're replying to a previous report.
@@ -52,6 +66,8 @@ The following commands all assume you're replying to a previous report.
 
  - `@BotUsername tpa` does the same as `tp` but also posts the report in the secondary (announcement) room.
  
+<br>
+
 ##Misc. Commands:
 
  - `>>status` prints the bot's current status.
