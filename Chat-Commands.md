@@ -72,7 +72,9 @@ The following commands all assume you're replying to a previous report.
 
  - `>>status` prints the bot's current status.
 
- - `>>(stats/info)` prints information about the bot.
+ - `>>info` prints an excerpt of the Home wiki page along with the names of all the owners.
+
+ - `>>stats` prints miscellaneous statistical information about the bot.
  
  - `>>(help/commands)` prints a link to this page.
  
