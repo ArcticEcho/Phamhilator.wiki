@@ -1,6 +1,6 @@
 ##Term Commands:
 
-The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/qt/qb)-(lq/spam/off/name) (if w, term's site name) regex-term`
+The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/qt/qb)-(lq/spam/off/name) (if w, term's site name) {regex-term}`
 
 ####Filter Types
 
@@ -50,9 +50,9 @@ For example,
 
 ##Tag Commands:
 
- - `>>add tag (site, e.g., stackoverflow.com) (tag name) (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
+ - `>>add tag (site, e.g., stackoverflow.com) {tag name} (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
  
- - `>>remove tag (site, e.g., stackoverflow.com) (tag name)` removes a tag from the specified site from the BTD.
+ - `>>remove tag (site, e.g., stackoverflow.com) {tag name}` removes a tag from the specified site from the BTD.
  
 <br>
 
@@ -76,7 +76,9 @@ The following commands all assume you're replying to a previous report.
 
  - `>>stats` prints miscellaneous statistical information about the bot.
  
- - `>>(help/commands)` prints a link to this page.
+ - `>>help` prints a link to this page.
+ 
+ - `>>flag (spam/off) {post URL}` flags the specified post.
  
 The following commands assume you're replying to a previous report.
 
