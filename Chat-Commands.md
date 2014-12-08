@@ -78,8 +78,6 @@ The following commands all assume you're replying to a previous report.
  
  - `>>help` prints a link to this page.
  
- - `>>flag (spam/off) {post URL}` flags the specified post.
- 
 The following commands assume you're replying to a previous report.
 
  - `@BotUsername (sanitise/sanitize/clean)` tells the bot to censor the report's title.
