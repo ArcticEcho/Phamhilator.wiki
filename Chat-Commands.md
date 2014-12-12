@@ -92,7 +92,7 @@ The following commands assume you're replying to a previous report.
 
 ##Owner Commands:
 
- - `>>start` starts (resumes) the bot.
+ - `>>resume` resumes the bot (if paused).
  
  - `>>pause` pauses the bot.
  
