@@ -80,14 +80,16 @@ The following commands all assume you're replying to a previous report.
  
 The following commands assume you're replying to a previous report.
 
- - `sanitise/sanitize/clean` tells the bot to censor the report's title.
+ - `clean` tells the bot to censor the report's title.
  
  - `del/delete/remove` tells the bot to delete report.
  
  - `why/terms` prints all the found terms (and their respective stats) of the report.
 
  - `ask` posts the report in all secondary rooms (to ask for clarification of the report's accuracy).
- 
+  
+<sup>*Note, some commands can also be combined. Such as: `tp why`, `tpa clean` & `fp del`.*</sup>
+
 <br>
 
 ##Owner Commands:
