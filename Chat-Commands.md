@@ -80,11 +80,13 @@ The following commands all assume you're replying to a previous report.
  
 The following commands assume you're replying to a previous report.
 
- - `@BotUsername (sanitise/sanitize/clean)` tells the bot to censor the report's title.
+ - `sanitise/sanitize/clean` tells the bot to censor the report's title.
  
- - `@BotUsername (del/delete/remove)` tells the bot to delete report.
+ - `del/delete/remove` tells the bot to delete report.
  
- - `@BotUsername (why/terms)` prints all the found terms (and their scores) of the report.
+ - `why/terms` prints all the found terms (and their respective stats) of the report.
+
+ - `ask` posts the report in all secondary rooms (to ask for clarification of the report's accuracy).
  
 <br>
 
