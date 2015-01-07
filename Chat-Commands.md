@@ -50,9 +50,9 @@ For example,
 
 ##Tag Commands:
 
- - `>>add tag (site, e.g., stackoverflow.com) {tag name} (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
+ - `>>add-tag (site, e.g., stackoverflow.com) {tag name} (optional: related meta discussion link. E.g., http://meta.stackoverflow.com/questions/0123456/blah-blah-blah)` adds a new tag for the specified site to the Bad Tag Definations.
  
- - `>>remove tag (site, e.g., stackoverflow.com) {tag name}` removes a tag from the specified site from the BTD.
+ - `>>del-tag (site, e.g., stackoverflow.com) {tag name}` removes a tag from the specified site from the BTD.
  
 <br>
 
@@ -82,7 +82,7 @@ The following commands assume you're replying to a previous report.
 
  - `clean` tells the bot to censor the report's title.
  
- - `del/delete/remove` tells the bot to delete report.
+ - `del` tells the bot to delete report.
  
  - `why/terms` prints all the found terms (and their respective stats) of the report.
 
@@ -98,17 +98,17 @@ The following commands assume you're replying to a previous report.
  
  - `>>pause` pauses the bot.
  
- - `>>add user (user id, e.g., 0123456)` adds a new user to the command access list.
+ - `>>add-user (user id, e.g., 0123456)` adds a new user to the command access list.
  
- - `>>ban user (user id, e.g., 0123456)` **permanently** bans a user from accessing *all* the bot's commands (this command is also **irreversible**).
+ - `>>ban-user (user id, e.g., 0123456)` **permanently** bans a user from accessing *all* the bot's commands (this command is also **irreversible**).
 
  - `>>threshold (percentage, e.g., 12.75)` sets the lower limit of the report accuracy percentage filter (do *not* include the percentage sign).
  
  - `>>kill-it-with-no-regrets-for-sure` tells the bot to shut down.
 
- - `>>full scan` enables/disables full scan functionality (answers detection, author rep/post score checks and question body checks). 
+ - `>>full-scan` enables/disables full scan functionality (answers detection, author rep/post score checks and question body checks). 
 
- - `>>set status enter-status-message-here` sets the bot's current status message (which printed by the `>>status` command).
+ - `>>set-status <enter status message here>` sets the bot's current status message (which printed by the `>>status` command).
  
 <br>
 
