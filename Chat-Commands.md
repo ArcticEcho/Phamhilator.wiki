@@ -75,6 +75,8 @@ The following commands all assume you're replying to a previous report.
  - `>>info` prints an excerpt of the Home wiki page along with the names of all the owners.
 
  - `>>stats` prints miscellaneous statistical information about the bot.
+
+ - `>>env` prints various hardware/software information about the current machine running Pham.
  
  - `>>help` prints a link to this page.
  
