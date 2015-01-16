@@ -78,7 +78,7 @@ The following commands all assume you're replying to a previous report.
 
  - `>>env` prints various hardware/software information about the current machine running Pham.
 
- - `>>log {report message ID}` prints a link to the request log entry of the specified report.
+ - `>>log {report message ID}` prints a link to the requested log entry of the specified report.
  
  - `>>help` prints a link to this page.
  
@@ -91,6 +91,8 @@ The following commands assume you're replying to a previous report.
  - `why/terms` prints all the found terms (and their respective stats) of the report.
 
  - `ask` posts the report in all secondary rooms (to ask for clarification of the report's accuracy).
+
+ - `log` prints a link to the log entry of the report.
   
 <sup>*Note, some commands can also be combined. Such as: `tp why`, `tpa clean` & `fp del`.*</sup>
 
