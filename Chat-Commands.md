@@ -77,6 +77,8 @@ The following commands all assume you're replying to a previous report.
  - `>>stats` prints miscellaneous statistical information about the bot.
 
  - `>>env` prints various hardware/software information about the current machine running Pham.
+
+ - `>>log {report message ID}` prints a link to the request log entry of the specified report.
  
  - `>>help` prints a link to this page.
  
