@@ -30,7 +30,7 @@ When adding/removing terms to/from the whitelist (`w`) the term's site must be s
 
 ####Editing Terms
 
-The `edit` command structure is the same as the`add` & `del` commands, but, the old and new term are separated by `¬¬¬`, for example,
+The `edit` command structure is the same as the `add` & `del` commands, but, the old and new term are separated by `¬¬¬`, for example,
 
  - `>>edit-b-qt-spam (?i)some-old-term¬¬¬(?i)some-new-term` this edits a blacklisted term belonging to the spam filter.
 
