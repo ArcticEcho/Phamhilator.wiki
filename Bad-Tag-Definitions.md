@@ -11,7 +11,7 @@ To add new definitions for site X (in this example lets say, "math.stackexchange
  3. Then add the desired tags to the file, separating each tag with a new line.
  
  <sup>Ideally, keep the tags alphabetically ordered, as with how the page is already laid out.
-   If you can't or don't bother, mention @Unihedron in your pull request. I'll clean it up.</sup>
+   If you can't or don't bother, mention Unihedron (@Vincentyification) in your pull request. I'll clean it up.</sup>
  
 For example, the file should look like this,
 
