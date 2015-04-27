@@ -1,7 +1,7 @@
 This is [the wiki][h1] for __[Phamhilator][h2]__!
 ---
 
-__[Phamhilator][h2]__ is a [.NET][a1]-based [internet bot][a2] written in [__`C#`__][a3] which watches over [the `/realtime` tab][a4] of [Stack Exchange][a5]. The project is created and lead by [Sam][u1] and ran on [the account Pham][u2], and can be found in [Low Quality Posts HQ][a6], a [chat room][a7] located on [Meta Stack Exchange][a7].
+__[Phamhilator][h2]__ is a [.NET][a1]-based network of [internet bot][a2]s written in [__`C#`__][a3] that watch over [the `/realtime` tab][a4] of [Stack Exchange][a5]. The project is created and lead by [Sam][u1] and primarily ran on [the account Pham][u2] (along with various other "sub-accounts"), and can be found in [Low Quality Posts HQ][a6], a [chat room][a7] located on [Meta Stack Exchange][a7].
 
 
 
