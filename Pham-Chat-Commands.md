@@ -1,3 +1,5 @@
+*Currently under construction...*
+
 ##Term Commands:
 
 The general structure of all term commands is as follows: `>>(add/del)-(b/w)-(a/qt/qb)-(lq/spam/off/name) (if w, term's site name) {regex-term}`
