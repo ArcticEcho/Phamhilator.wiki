@@ -1,10 +1,10 @@
 #Getting an API key
 
-To access Yam's API you must have a (valid) API key. A key can typically be obtained by contacting one of the project leaders ([**`@Unihedron`**](http://stackoverflow.com/users/3622940), [**`@ProgramFOX`**](http://stackoverflow.com/users/2619912) or [**`@Sam`**](http://stackoverflow.com/users/2246344)) via the [Low Quality Posts HQ](http://chat.meta.stackexchange.com/rooms/773) chat room.
+To access Yam's API you must first have a (valid) API key. A key can typically be obtained by contacting one of the project leaders ([**`@Unihedron`**](http://stackoverflow.com/users/3622940), [**`@ProgramFOX`**](http://stackoverflow.com/users/2619912) or [**`@Sam`**](http://stackoverflow.com/users/2246344)) via the [Low Quality Posts HQ](http://chat.meta.stackexchange.com/rooms/773) chat room.
 
 #Starting a new session
 
-Before sending your first request, you must first supply a [`RemoteClientConnectionRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteClientConnectionRequest.cs#L25-L32) (as JSON) upon connecting to create a new "session". If the request is accepted you'll receive, "`Connection accepted! \o/`", otherwise, "`Connection rejected. :p`".
+Before sending your first request, you must supply a [`RemoteClientConnectionRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteClientConnectionRequest.cs#L25-L32) (as JSON) upon connecting to create a new "session". If the request is accepted you'll receive, "`Connection accepted! \o/`", otherwise, "`Connection rejected. :p`".
 
 Your session will be automatically ended upon disconnection. 
 
@@ -16,6 +16,8 @@ Example request,
     "UseGZip":true
 }
 ```
+
+Note, specifying `UseGZip` as `true` will require all subsequent requests to be zipped (all further responses from the server will also be zipped).
 
 <sup><i>(Submitting this request must be done <b>every time</b> you [re]connect to one of the endpoints.)</i></sup>
 
