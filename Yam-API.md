@@ -17,7 +17,7 @@ Example request,
 }
 ```
 
-<sup><i>(Submitting this request must be done <b>every time</b> you [re]connect.)</i></sup>
+<sup><i>(Submitting this request must be done <b>every time</b> you [re]connect to one of the endpoints.)</i></sup>
 
 ###API endpoints
 
@@ -31,7 +31,7 @@ Example request,
 
 #Listening to the real-time post socket
 
-Simply connect to the post socket (port **`45010`**) and you'll receive a stream of [`Question`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Question.cs#L27-L70)s and [`Answer`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Answer.cs#L27-L42)s as and when they become active, being either: "bumped" by an edit or just created. (You guessed it, all in JSON.)
+Simply connect to the post socket and you'll receive a stream of [`Question`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Question.cs#L27-L50)s and [`Answer`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Answer.cs#L27-L42)s as and when they become active, being either: "bumped" by an edit or just created. (You guessed it, all in JSON.)
 
 Example Question,
 
@@ -73,5 +73,21 @@ Example Answer,
 
 #Querying the network-wide post log
 
-*Currently under construction...*
+Once you're hooked up with the post query socket you can begin sending [`RemoteLogRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteLogRequest.cs#L25-L30)s.
+
+ - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that support searching: `Site`, `Title`, `Body`, `CreationDate`, `AuthorName` & `AuthorNetworkId`.
+
+ - **`SearchPattern`**: A RegEx pattern used as the search predicate.
+
+ - **`PostType`**: The type of posts to search for, e.g., only return answers. Supported types: `answers`, `questions` & `all`.
+
+Example request,
+
+```JSON
+{
+    "SearchBy":"title",
+    "SearchPattern":"(?i)\bneed help\b",
+    "PostType":"questions"
+}
+```
 
