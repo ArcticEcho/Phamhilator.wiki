@@ -75,9 +75,9 @@ Example Answer,
 
 Once you're hooked up with the post query socket you can begin sending [`RemoteLogRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteLogRequest.cs#L25-L30)s.
 
- - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that support searching: `Site`, `Title`, `Body`, `CreationDate`, `AuthorName` & `AuthorNetworkId`.
+ - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that (currently) support searching: `Site`, `Title`, `Body`, `CreationDate`, `AuthorName` & `AuthorNetworkId`.
 
- - **`SearchPattern`**: A RegEx pattern used as the search predicate.
+ - **`SearchPattern`**: A RegEx pattern used as the search predicate (advanced search pattern support planned).
 
  - **`PostType`**: The type of posts to search for, e.g., only return answers. Supported types: `answers`, `questions` & `all`.
 
