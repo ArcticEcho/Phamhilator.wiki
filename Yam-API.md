@@ -4,7 +4,7 @@ Before attempting to use Yam's API, you must have a (valid) API key. Which can o
 
 #Starting a new session
 
-Before using the API, you must first supply a [`RemoteClientConnectionRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteClientConnectionRequest.cs#L25-L29) (as JSON) *upon connecting* to create a new "session". If the request is accepted you'll receive, "`Connection accepted! \o/`", otherwise, "`Connection rejected. :p`".
+Before using the API, you must first supply a [`RemoteClientConnectionRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteClientConnectionRequest.cs#L25-L32) (as JSON) *upon connecting* to create a new "session". If the request is accepted you'll receive, "`Connection accepted! \o/`", otherwise, "`Connection rejected. :p`".
 
 Your session will be automatically ended upon disconnection. 
 
@@ -21,15 +21,15 @@ Example request,
 
 ###API endpoints
 
- - IP: use the IP address mentioned in the email that contains your API key.
+ - **IP**: use the IP address mentioned in the email that contains your API key.
 
- - Port,
+ - **Port**,
 
   - For listening to the *real-time post socket*, use **`45010`**.
 
   - For *log querying*, use **`45011`**.
 
-#The network-wide real-time post socket
+#Listening to the real-time post socket
 
 *Currently under construction...*
 
