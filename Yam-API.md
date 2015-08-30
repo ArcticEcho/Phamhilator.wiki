@@ -77,11 +77,19 @@ Example Answer,
 
 Once you're hooked up with the post query socket you can begin sending [`RemoteLogRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteLogRequest.cs#L25-L30)s.
 
- - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that (currently) support searching: `Site`, `Title`, `Body`, `CreationDate`, `AuthorName` & `AuthorNetworkId`.
+ - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that (currently) support searching: `Site`, `Title`, `Body`, `AuthorName` & `AuthorNetworkId`.
 
  - **`SearchPattern`**: A RegEx pattern used as the search predicate (advanced search pattern support planned).
 
  - **`PostType`**: The type of posts to search for, e.g., only return answers. Supported types: `answers`, `questions` & `all`.
+
+ - **`StartCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts created *before* the specified value (i.e., all posts created before this value will *not* be returned).
+
+ - **`EndCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts created *after* the specified value (i.e., all posts created after this value will *not* be returned).
+
+ - **`StartEntryDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts added to the log *before* the specified value (i.e., all posts whose timestamp is before this value will *not* be returned).
+
+ - **`EndEntryDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts added to the log *after* the specified value (i.e., all posts whose timestamp is after this value will *not* be returned).
 
 Example request,
 
