@@ -83,13 +83,13 @@ Once you're hooked up with the post query socket you can begin sending [`RemoteL
 
  - **`PostType`**: The type of posts to search for, e.g., only return answers. Supported types: `answers`, `questions` & `all`.
 
- - **`StartCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts created *before* the specified value (i.e., all posts created before this value will *not* be returned).
+ - **`StartCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used to exclude posts created *before* the specified value (i.e., all posts created before this value will *not* be returned).
 
- - **`EndCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts created *after* the specified value (i.e., all posts created after this value will *not* be returned).
+ - **`EndCreationDate`**: A `DateTime` value for filtering out posts created *after* the specified value (i.e., all posts created after this value will *not* be returned).
 
- - **`StartEntryDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts added to the log *before* the specified value (i.e., all posts whose timestamp is before this value will *not* be returned).
+ - **`StartEntryDate`**: A `DateTime` value used to exclude posts which were added to the log *before* the specified value (i.e., all posts whose timestamps are before this value will *not* be returned).
 
- - **`EndEntryDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used for filtering out posts added to the log *after* the specified value (i.e., all posts whose timestamp is after this value will *not* be returned).
+ - **`EndEntryDate`**: A `DateTime` value for excludng posts which were added to the log *after* the specified value (i.e., all posts whose timestamp is after this value will *not* be returned).
 
 Example request,
 
