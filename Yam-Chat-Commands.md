@@ -2,7 +2,7 @@
 
  - **`status`**: prints each bot's error rate stats.
 
- - **`log stats`**: prints misc data about Yams netwrok-wide post log (such as: log size, compression ratio, etc.).
+ - **`log stats`**: prints misc data about Yams network-wide post log (such as: log size, compression ratio, etc.).
 
  - **`local stats`**: prints local (internal) data transfer rates (between Yam/Pham/Gham).
 
@@ -10,7 +10,7 @@
 
 ## Privileged Users
 
- - **`search log (questions|answers|all) (body|title|authorName|authorNetworkID|site) <regex pattern>`: searches Yah's network-wide post log using the supplied arguments (returns a maximum of 100 posts).
+ - **`search log (questions|answers|all) (body|title|authorName|authorNetworkID|site) <regex pattern>`: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts).
 
 ## Owner/ROs
 
