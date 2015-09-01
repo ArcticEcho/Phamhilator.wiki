@@ -14,7 +14,7 @@
 
  - **`search log (questions|answers|all) (body|title|authorName|authorNetworkID|site) <regex pattern>`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts).
 
-## Owner/ROs
+## Owner/ROs/Mods
 
  - **`stop`**: shuts down the bot.
 
