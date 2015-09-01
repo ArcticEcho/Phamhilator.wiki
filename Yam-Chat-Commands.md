@@ -1,5 +1,7 @@
 ## Normal User Commands
 
+ - **`commands`**: posts a link to this page.
+
  - **`status`**: prints each bot's error rate stats.
 
  - **`log stats`**: prints misc data about Yams network-wide post log (such as: log size, compression ratio, etc.).
