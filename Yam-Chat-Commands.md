@@ -12,9 +12,30 @@
 
 ## Privileged Users
 
- - **`search log (questions|answers|all) (body|title|authorName|authorNetworkID|site) <regex pattern>`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts).
+ - **`search {post type} [{post property}:<search pattern>, ...]`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts, or 500 if you have owner access).
 
-  Example: `@Yam search log questions title (?i)\bhelp me\b`
+ Post types:
+  - **`answers`**
+  - **`questions`**
+  - **`all`**
+
+ Post properties (with search pattern types):
+  - **`body`**: regex.
+  - **`title`**: regex.
+  - **`score`**: numerical.
+  - **`site`**: regex.
+  - **`createdAfter`**: date.
+  - **`createdBefore`**: date.
+  - **`authorName`**: regex.
+  - **`authorRep`**: numerical.
+  - **`authorNetworkID`**: regex.
+
+ Search pattern types:
+  - **Regex**: A RegEx pattern must be supplied when searching a "regex" post property.
+  - **Numerical**: Only the mathematical symbols: `<`, `>`, `<=` & `>=` accompanied with a single number (non-decimal) can be used with "numerical" post properties.
+  - **Date**: A date (in ISO format UTC, i.e., `YYYY/MM/DDTHH:MMZ`) must be used when searching "date" post properties (time element is optional).
+
+  Example: `@Yam search questions createdAfter:2015-08-29T08:00Z title:(?i)\bhelp me\b site:^stackoverflow\.com$ score:<0`
 
 ## Owner/ROs/Mods
 
