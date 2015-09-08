@@ -75,29 +75,40 @@ Example Answer,
 
 #Querying the network-wide post log
 
-Once you're hooked up with the post query socket you can begin sending [`RemoteLogRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteLogRequest.cs#L25-L30)s.
+Once you're hooked up with the post query socket you can begin sending [`RemoteLogRequest`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.UI/RemoteLogRequest.cs)s. (It is _not_ required to use every property when submitting a `RemoteLogRequest`, you will however, receive broader results.)
 
- - **`SearchBy`**: A name of one of the properties of the [`Post`](https://github.com/ArcticEcho/Phamhilator/blob/Pham-V2/Yam.Core/Post.cs#L27-L39) class. Properties that (currently) support searching: `Site`, `Title`, `Body`, `AuthorName` & `AuthorNetworkId`.
+ - **`PostType`**: The type of posts to search for, e.g., only answers or questions. Supported types: `answers`, `questions` & `all`.
 
- - **`SearchPattern`**: A RegEx pattern used as the search predicate (advanced search pattern support planned).
+ Post properties (with search pattern types):
+  - **`Site`**: regex.
+  - **`Title`**: regex.
+  - **`Body`**: regex.
+  - **`Score`**: numerical.
+  - **`CreatedAfter`**: date.
+  - **`CreatedBefore`**: date.
+  - **`EntryAddedAfter`**: date.
+  - **`EntryAddedBefore`**: date.
+  - **`AuthorName`**: regex.
+  - **`AuthorRep`**: numerical.
+  - **`AuthorNetworkID`**: regex.
 
- - **`PostType`**: The type of posts to search for, e.g., only return answers. Supported types: `answers`, `questions` & `all`.
-
- - **`StartCreationDate`**: A `DateTime` value (e.g., `/Date(1434629698000+0100)/`) used to exclude posts created *before* the specified value (i.e., all posts created before this value will *not* be returned).
-
- - **`EndCreationDate`**: A `DateTime` value for filtering out posts created *after* the specified value (i.e., all posts created after this value will *not* be returned).
-
- - **`StartEntryDate`**: A `DateTime` value used to exclude posts which were added to the log *before* the specified value (i.e., all posts whose timestamps are before this value will *not* be returned).
-
- - **`EndEntryDate`**: A `DateTime` value for excludng posts which were added to the log *after* the specified value (i.e., all posts whose timestamp is after this value will *not* be returned).
+ Search pattern types:
+  - **Regex**: A RegEx pattern must be supplied when searching a "regex" post property.
+  - **Numerical**: Only the mathematical symbols: `<`, `>`, `<=` & `>=` accompanied with a single number (non-decimal) can be used with "numerical" post properties.
+  - **Date**: A date (in ISO format UTC, i.e., `YYYY/MM/DDTHH:MMZ`) must be used when searching "date" post properties (time element is optional).
 
 Example request,
 
 ```JSON
 {
-    "SearchBy":"title",
-    "SearchPattern":"(?i)\bneed help\b",
-    "PostType":"questions"
+    "PostType":"questions",
+    "Site":"^stackoverflow\.com^",
+    "Title":"(?i)\bhelp\b",
+    "Body":"(?i)\bgimmeh deh codez\b",
+    "Score":"<-2",
+    "CreatedAfter":"2015-08-29T08:00Z"
 }
 ```
+
+_Note: you'll receive a maximum of **250** entries._
 
