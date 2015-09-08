@@ -103,8 +103,8 @@ Example request,
 {
     "PostType":"questions",
     "Site":"^stackoverflow\\.com^",
-    "Title":"(?i)\bhelp\b",
-    "Body":"(?i)\bgimmeh deh codez\b",
+    "Title":"(?i)\\bhelp\\b",
+    "Body":"(?i)\\bgimmeh deh codez\\b",
     "Score":"<-2",
     "CreatedAfter":"2015-08-29T08:00Z"
 }
