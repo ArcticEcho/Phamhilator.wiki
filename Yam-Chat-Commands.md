@@ -20,10 +20,10 @@
   - **`all`**
 
  Post properties (with search pattern types):
-  - **`body`**: regex.
-  - **`title`**: regex.
-  - **`score`**: numerical.
   - **`site`**: regex.
+  - **`title`**: regex.
+  - **`body`**: regex.
+  - **`score`**: numerical.
   - **`createdAfter`**: date.
   - **`createdBefore`**: date.
   - **`authorName`**: regex.
