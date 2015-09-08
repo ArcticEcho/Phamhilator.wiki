@@ -102,7 +102,7 @@ Example request,
 ```JSON
 {
     "PostType":"questions",
-    "Site":"^stackoverflow\.com^",
+    "Site":"^stackoverflow\\.com^",
     "Title":"(?i)\bhelp\b",
     "Body":"(?i)\bgimmeh deh codez\b",
     "Score":"<-2",
