@@ -12,7 +12,7 @@
 
 ## Privileged Users
 
- - **`search {post type} [{post property}:<search pattern>, ...]`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts, or 500 if you have owner access).
+ - **`search {post type} [{post property}:<search pattern>, ...]`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts, or 250 if you have owner access).
 
  Post types:
   - **`answers`**
