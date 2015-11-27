@@ -4,8 +4,6 @@ Yam is the workhorse of the Phamhilator project; with the following responsibili
 
  - API request handling,
 
- - Network-wide post logging,
-
  - Client authentication,
 
  - Automatic updates (planned).
