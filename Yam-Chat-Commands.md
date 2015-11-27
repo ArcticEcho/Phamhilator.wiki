@@ -4,38 +4,13 @@
 
  - **`status`**: prints each bot's error rate stats.
 
- - **`log stats`**: prints misc data about Yams network-wide post log (such as: log size, compression ratio, etc.).
-
  - **`local stats`**: prints local (internal) data transfer rates (between Yam/Pham/Gham).
 
  - **`remote stats`**: prints remote (external) data transfer rates (between Yam and remote clients).
 
 ## Privileged Users
 
- - **`search {post type} [{post property}:<search pattern>, ...]`**: searches Yam's network-wide post log using the supplied arguments (returns a maximum of 100 posts, or 250 if you have owner access).
-
- Post types:
-  - **`answers`**
-  - **`questions`**
-  - **`all`**
-
- Post properties (with search pattern types):
-  - **`site`**: regex.
-  - **`title`**: regex.
-  - **`body`**: regex.
-  - **`score`**: numerical.
-  - **`createdAfter`**: date.
-  - **`createdBefore`**: date.
-  - **`authorName`**: regex.
-  - **`authorRep`**: numerical.
-  - **`authorNetworkID`**: regex.
-
- Search pattern types:
-  - **Regex**: A RegEx pattern must be supplied when searching a "regex" post property.
-  - **Numerical**: Only the mathematical symbols: `<`, `>`, `<=` & `>=` accompanied with a single number (non-decimal) can be used with "numerical" post properties.
-  - **Date**: A date (in ISO format UTC, i.e., `YYYY/MM/DDTHH:MMZ`) must be used when searching "date" post properties (time element is optional).
-
-  Example: `@Yam search questions createdAfter:2015-08-29T08:00Z title:(?i)\bhelp me\b site:^stackoverflow\.com$ score:<0`
+*No commands exist for this group currently.*
 
 ## Owner/ROs/Mods
 
