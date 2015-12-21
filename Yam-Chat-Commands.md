@@ -1,12 +1,10 @@
 ## Normal User Commands
 
+ - **`alive`**: posts a message with the bot's uptime.
+
  - **`commands`**: posts a link to this page.
 
- - **`status`**: prints each bot's error rate stats.
-
- - **`local stats`**: prints local (internal) data transfer rates (between Yam/Pham/Gham).
-
- - **`remote stats`**: prints remote (external) data transfer rates (between Yam and remote clients).
+ - **`version`**: posts the version information of the bot.
 
 ## Privileged Users
 
@@ -16,6 +14,6 @@
 
  - **`stop`**: shuts down the bot.
 
- - **`add user`**: adds a new user to the privileged users list.
+ - **`add user`**: adds a new user to the privileged users list (includes Pham).
 
- - **`add remote client <name> <email address>`**: adds/authorises a new remote client (sends a new API key, plus the server's IP).
+ - **`update`**: checks for new updates and applies them if available.
