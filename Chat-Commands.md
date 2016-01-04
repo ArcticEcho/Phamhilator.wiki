@@ -12,7 +12,7 @@
 
 ## Users Over 3K Rep
 
- - **`del`**: deletes a message posted by the bot.
+ - **`del`**: deletes a message posted by the bot (reply to the message you wish to delete).
 
 ## Owners/ROs
 
