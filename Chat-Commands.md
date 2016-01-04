@@ -10,7 +10,7 @@
 
  - **`why`**: prints the post's classification meta data.
 
-# Users Over 3K Rep
+## Users Over 3K Rep
 
  - **`del`**: deletes a message posted by the bot.
 
