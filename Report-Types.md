@@ -2,7 +2,7 @@ Pham attempts to suggest appropriate actions in response to certain posts which 
 
 ##Edit
 
-The post has not been deemed "severe" enough to warrant closure (or deletion), but is still not in an ideal condition either.
+The post has **not** been deemed "severe" enough to warrant closure (or deletion), but is still not in an ideal condition either. Editing the post is probably the best solution.
 
 ##Close
 
