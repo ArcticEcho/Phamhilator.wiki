@@ -8,7 +8,8 @@
 
  - **`version`**: posts the version information of the bot.
 
- - **`why`**: prints the post's classification meta data (must be a reply to a report).
+ - **`why`**: prints the post's classification meta data (must be a reply to a report). *Coming soon...*
+
 
 ## Users Over 3K Rep
 
